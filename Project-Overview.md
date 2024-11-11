@@ -47,7 +47,7 @@ Buildroot Repository and Application code will be hosted at [GitHub - final-proj
 Trapti Damodar Balgi
 
 ## Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/users/traptibalgi/projects/1/views/1)
 
 
 
