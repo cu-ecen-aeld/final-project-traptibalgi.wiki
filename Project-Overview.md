@@ -9,31 +9,30 @@ The client Pi will use OpenCV for detecting traffic lights and TensorFlow Lite f
 ![block_diagram](https://github.com/user-attachments/assets/37b67c12-49b6-4f2b-b4f6-cc810aebad2d)
 
 ## Target Build System
-This project will use a Buildroot system for the server Pi. The client Pi will use a standard Linux image.
-Server Pi: Will use a custom Buildroot Linux image
-Client Pi: Will use a standard Linux image.
+* Server Pi: Will use a custom Buildroot Linux image
+* Client Pi: Will use a standard Linux image.
 
 ## Hardware Platform
 This project will use the Raspberry Pi 4B as the primary hardware platform.
 
 ### Hardware Components
-1. USB Camera: Logitech C270
-1. LEDs: To indicate the detected traffic light color (red, yellow, green)
+* USB Camera: Logitech C270
+* LEDs: To indicate the detected traffic light color (red, yellow, green)
 
 ## Open Source Projects Used
-1. [OpenCV](https://github.com/opencv/opencv)
-2. [TensorFlow Lite](https://www.tensorflow.org/lite)
-3. [Buildroot](https://github.com/buildroot/buildroot)
+* [OpenCV](https://github.com/opencv/opencv)
+* [TensorFlow Lite](https://www.tensorflow.org/lite)
+* [Buildroot](https://github.com/buildroot/buildroot)
 
 ## Previously Discussed Content
-1. Buildroot
-2. Socket Communication
+* Buildroot
+* Socket Communication
 
 ## New Content
-1. Building a custom Linux image using Buildroot for Raspberry Pi
-2. TensorFlow Lite
-3. OpenCV
-4. Integrating LEDs
+* Building a custom Linux image using Buildroot for Raspberry Pi
+* TensorFlow Lite
+* OpenCV
+* Integrating LEDs
 
 ## Shared Material
 This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured a camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
