@@ -1,14 +1,17 @@
 # Traffic Light Detection System
 
 ##  Overview
-This project aims to develop a Traffic Light Detection System using a Raspberry Pi 4B, camera module, and machine learning techniques. The system will identify traffic lights and classify their color (red, yellow, or green). Based on the classification, the corresponding color LED will be lit up. This system can be beneficial for autonomous driving applications, traffic monitoring, and urban planning.
+This project aims to develop a Traffic Light Detection System using two Raspberry Pi 4B devices, a camera module, and machine learning techniques. The server Pi, will capture video frames and send them to the client Pi over a socket connection. The client Pi will identify traffic lights and classify their color (red, yellow, or green). Based on the classification, the corresponding color LED will be lit up. This system can be beneficial for autonomous driving applications, traffic monitoring, and urban planning.
 
-The project will use OpenCV for color and object detection and TensorFlow Lite for model inference, ensuring real-time performance on the Raspberry Pi. The traffic light detection will involve capturing live video from a camera, detecting the traffic light using OpenCV, and classifying its color using a pretrained EfficientNet Lite model. 
+The client Pi will use OpenCV for detecting traffic lights and TensorFlow Lite for color classification, with the help of a pretrained EfficientNet Lite model. 
 
 ### Block Diagram
+![block_diagram](https://github.com/user-attachments/assets/37b67c12-49b6-4f2b-b4f6-cc810aebad2d)
 
 ## Target Build System
-This project will use a Buildroot system.
+This project will use a Buildroot system for the server Pi. The client Pi will use a standard Linux image.
+Server Pi: Will use a custom Buildroot Linux image
+Client Pi: Will use a standard Linux image.
 
 ## Hardware Platform
 This project will use the Raspberry Pi 4B as the primary hardware platform.
@@ -24,15 +27,18 @@ This project will use the Raspberry Pi 4B as the primary hardware platform.
 
 ## Previously Discussed Content
 1. Buildroot
+2. Socket Communication
 
 ## New Content
 1. Building a custom Linux image using Buildroot for Raspberry Pi
 2. TensorFlow Lite
 3. OpenCV
-4. Integrating LED
+4. Integrating LEDs
 
 ## Shared Material
-NA
+This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured a camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
+
+The idea is similar, but this Traffic Light Detection System takes it a step further by adding real-time processing and traffic light color detection using machine learning. I anticipate depending more on my previous socket assignments for the common parts between both projects but will add if I use any additional material from that work.
 
 ## Source Code Organization
 Buildroot Repository and Application code will be hosted at [GitHub - final-project-traptibalgi](https://github.com/cu-ecen-aeld/final-project-traptibalgi)
