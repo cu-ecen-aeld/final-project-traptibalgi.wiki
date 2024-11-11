@@ -28,11 +28,13 @@ This project will use the Raspberry Pi 4B as the primary hardware platform.
 * Buildroot
 * Socket Communication
 
+I will be using content from previous assignments - for building the custom image as well as for my socket communication between the server and the client. Specifics will be added as I progress in the project.
+
 ## New Content
-* Building a custom Linux image using Buildroot for Raspberry Pi
-* TensorFlow Lite
-* OpenCV
-* Integrating LEDs
+* Buildroot: Building a custom Linux image using Buildroot for Raspberry Pi
+* TensorFlow Lite: Use TensorFlow Lite for real-time traffic light color classification.
+* OpenCV: Implement OpenCV for detecting traffic lights in video frames.
+* Integrating LEDs: Use LEDs to display the detected traffic light color.
 
 ## Shared Material
 This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured a camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
