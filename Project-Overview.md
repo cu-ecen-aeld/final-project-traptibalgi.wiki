@@ -8,6 +8,12 @@ The client Pi will use OpenCV for detecting traffic lights and TensorFlow Lite f
 ### Block Diagram
 ![block_diagram](https://github.com/user-attachments/assets/37b67c12-49b6-4f2b-b4f6-cc810aebad2d)
 
+## Project Goals
+* Real-time Traffic Light Detection: Detect traffic lights from video frames captured by the server Pi.
+* Traffic Light Color Classification: Classify the detected traffic lights' colors (red, yellow, green) on the client Pi using machine learning.
+* Communication Between Pis: Establish socket communication for transferring video frames from the server Pi to the client Pi.
+* LED Indicator System: Light up LEDs on the client Pi corresponding to the detected traffic light color.
+
 ## Target Build System
 * Server Pi: Will use a custom Buildroot Linux image
 * Client Pi: Will use a standard Linux image.
