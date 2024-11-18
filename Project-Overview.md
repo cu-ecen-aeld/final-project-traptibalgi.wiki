@@ -35,6 +35,7 @@ This project will use the Raspberry Pi 4B as the primary hardware platform.
 * Socket Communication
 
 I will be using content from previous assignments - for building the custom image as well as for my socket communication between the server and the client. Specifics will be added as I progress in the project.
+Update: For the buildroot repository, I used the assignment 4 repository as a base.
 
 ## New Content
 * Buildroot: Building a custom Linux image using Buildroot for Raspberry Pi
