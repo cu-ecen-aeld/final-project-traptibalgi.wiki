@@ -57,6 +57,11 @@ Trapti Damodar Balgi
 ## Schedule Page
 [Project Schedule](https://github.com/users/traptibalgi/projects/1/views/1)
 
+## References Used for Setup and Starter Code
+1. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot
+2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/V4L2-Drivers-for-Camera-interfacing
+3. https://github.com/siewertsmooc/RTES-ECEE-5623/blob/main/simple-capture/capture.c#L92
+
 
 
 
