@@ -35,7 +35,6 @@ This project will use the Raspberry Pi 4B as the primary hardware platform.
 * Socket Communication
 
 I will be using content from previous assignments - for building the custom image as well as for my socket communication between the server and the client. Specifics will be added as I progress in the project.
-Update: For the buildroot repository, I used the assignment 4 repository as a base.
 
 ## New Content
 * Buildroot: Building a custom Linux image using Buildroot for Raspberry Pi
@@ -47,6 +46,8 @@ Update: For the buildroot repository, I used the assignment 4 repository as a ba
 This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured a camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
 
 The idea is similar, but this Traffic Light Detection System takes it a step further by adding real-time processing and traffic light color detection using machine learning. I anticipate depending more on my previous socket assignments for the common parts between both projects but will add if I use any additional material from that work.
+
+For the traffic light detection using OpenCV, I used code from ECEN5623 (simple-hough-eliptical-interactive authored by Sam Siewert) as starter code.
 
 ## Source Code Organization
 Buildroot Repository and Application code will be hosted at [GitHub - final-project-traptibalgi](https://github.com/cu-ecen-aeld/final-project-traptibalgi)
