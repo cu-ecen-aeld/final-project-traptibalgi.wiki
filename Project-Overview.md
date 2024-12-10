@@ -53,6 +53,9 @@ Trapti Damodar Balgi
 ## Schedule Page
 [Project Schedule](https://github.com/users/traptibalgi/projects/1/views/1)
 
+## Demo Video
+[DEMO VIDEO](https://github.com/cu-ecen-aeld/final-project-traptibalgi/wiki/Trapti's-Final-Project-Video)
+
 
 
 
