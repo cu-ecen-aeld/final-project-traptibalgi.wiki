@@ -1,52 +1,51 @@
 # Traffic Light Detection System
 
 ##  Overview
-This project aims to develop a Traffic Light Detection System using two Raspberry Pi 4B devices, a camera module, and machine learning techniques. The server Pi, will capture video frames and send them to the client Pi over a socket connection. The client Pi will identify traffic lights and classify their color (red, yellow, or green). Based on the classification, the corresponding color LED will be lit up. This system can be beneficial for autonomous driving applications, traffic monitoring, and urban planning.
+This project aims to develop a Traffic Light Detection System using two Raspberry Pi 4B devices, a USB camera, and OpenCV. The system consists of a server Raspberry Pi and a client Raspberry Pi:
 
-The client Pi will use OpenCV for detecting traffic lights and color classification. 
+1. The server Pi captures video frames from a USB camera and transmits them to the client over a socket connection.
+1. The client Pi processes the received video frames using OpenCV to detect traffic lights and classify their colors (red, yellow, or green). Based on the classification, an LED corresponding to the detected color will light up. The client Pi will use OpenCV for detecting traffic lights and color classification. 
 
 ### Block Diagram
 ![Block Diagram](https://github.com/user-attachments/assets/399fc6e8-f768-4c3e-8f78-ec91ba662dcd)
 
 ## Project Goals
 * Real-time Traffic Light Detection: Detect traffic lights from video frames captured by the server Pi.
-* Traffic Light Color Classification: Classify the detected traffic lights' colors (red, yellow, green) on the client Pi using OpenCV.
-* Communication Between Pis: Establish socket communication for transferring video frames from the server Pi to the client Pi.
-* LED Indicator System: Light up LEDs on the client Pi corresponding to the detected traffic light color.
+* Traffic Light Color Classification: Use OpenCV on the client Pi to classify the detected traffic lights' colors (red, yellow, green).
+* Communication Between Pis: Establish a socket communication for transferring video frames from the server Pi to the client Pi.
+* LED Indicator System: Light up LEDs on the client Pi corresponding to the classified traffic light color.
 
 ## Target Build System
-* Server Pi: Will use a custom Buildroot Linux image
-* Client Pi: Will use a standard Linux image.
+* Server Pi: Runs on a custom Buildroot Linux image.
+* Client Pi: Operates on a standard Linux image.
 
 ## Hardware Platform
-This project will use the Raspberry Pi 4B as the primary hardware platform.
+This project uses the Raspberry Pi 4B as the primary hardware platform for both the server and client.
 
 ### Hardware Components
-* USB Camera: Logitech C270
-* LEDs: To indicate the detected traffic light color (red, yellow, green)
+* USB Camera: Logitech C270 for video capture.
+* LEDs: Red, yellow, and green LEDs to display the detected traffic light color.
 
 ## Open Source Projects Used
-* [OpenCV](https://github.com/opencv/opencv)
-* [Buildroot](https://github.com/buildroot/buildroot)
+* [OpenCV](https://github.com/opencv/opencv) - For image processing and traffic light color classification.
+* [Buildroot](https://github.com/buildroot/buildroot) - For creating a custom Linux image for the server Pi.
 
 ## Previously Discussed Content
-* Buildroot
-* Socket Communication
-
-I will be using content from previous assignments - for building the custom image as well as for my socket communication between the server and the client. Specifics will be added as I progress in the project.
+* Buildroot - Knowledge from previous assignments on building custom Linux images for embedded devices.
+* Socket Communication - Techniques from pevious assignments to establish a socket communication over a network for data transfer.
 
 ## New Content
-* Buildroot: Building a custom Linux image using Buildroot for Raspberry Pi
-* OpenCV: Implement OpenCV for detecting traffic lights and color classification in video frames.
-* Integrating LEDs: Use LEDs to display the detected traffic light color.
+* Buildroot: Building a custom Linux image using Buildroot for the server Pi
+* OpenCV: Implementing traffic light detection and color classification.
+* Integrating LEDs: Use LEDs to display the classified traffic light color.
 
 ## Shared Material
-This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured a camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
+This project is similar to a class project I did in a previous semester (ECEN 5623), where one board captured camera feed and sent it to another board over a network using UDP sockets. The focus of that project was to handle video smoothly on a single CPU, with careful scheduling to keep the feed steady.
 
-The idea is similar, but this Traffic Light Detection System takes it a step further by adding real-time processing and traffic light color detection using machine learning. I anticipate depending more on my previous socket assignments for the common parts between both projects but will add if I use any additional material from that work.
+The idea is similar, but this Traffic Light Detection System takes it a step further by adding real-time processing and traffic light color detection using OpenCV. I did not end up using any content from this project.
 
 ## Source Code Organization
-Buildroot Repository and Application code will be hosted at [GitHub - final-project-traptibalgi](https://github.com/cu-ecen-aeld/final-project-traptibalgi)
+Buildroot Repository and Application code will both be hosted at [GitHub - final-project-traptibalgi](https://github.com/cu-ecen-aeld/final-project-traptibalgi)
 
 ## Team project members:
 Trapti Damodar Balgi
