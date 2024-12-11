@@ -1,23 +1,39 @@
 # Overview
-This page provide's an overview of Trapti's contribution to the AESD Final Project
+This project focuses on developing a Traffic Light Detection System using the following key components:
+
+* Two Raspberry Pi 4B devices
+* A USB camera
+* OpenCV for image processing
+
+## System Architecture:
+
+### Server Raspberry Pi:
+* Captures video frames using a USB camera.
+* Transmits frames to the client Raspberry Pi via a socket connection using UDP.
+
+### Client Raspberry Pi:
+* Processes the received frames using OpenCV.
+* Detects traffic lights and classifies their colors (red, yellow, or green).
+* Lights up corresponding LEDs to indicate the result.
 
 # Video Outline
-See <TODO: insert link to video>
 
-The video demonstrates:
+This Video Demonstrates:
 
-Setup of widget X
-Connect to widget X using widget Y
-Show feature Z of Widget X
+* A quick overview of the project.
+* The setup process for implementing the system.
+* A live demo showing how the system works.
 
 # Challenges
 
-1. Real-Time Processing with acceptable performance
-2. Traffic Light Detection using OpenCV
-3.
+1. Real-Time Processing with Improved Performance:
+Initially, I transferred frames over TCP without encoding or decoding, resulting in slow performance—around 5-6 FPS on a moderately slow network. By switching to UDP and incorporating JPEG encoding/decoding, performance improved significantly, reaching approximately 20 FPS on the same network.
 
-# Lessons Learned
+2. Traffic Light Detection with OpenCV:
+OpenCV was effective, but the traffic light detection occasionally produced false positives. Integrating TensorFlow Lite and leveraging its models could enhance accuracy. However, achieving good performance with TensorFlow Lite might require an additional hardware accelerator.
 
-1. V4L2
-2. OpenCV Capabilities
-3.
+# Lessons Learned:
+
+1. Building custom Linux images tailored to specific hardware.
+2. Capturing video using V4L2 and understanding its workflow.
+3. Utilizing OpenCV for image processing and exploring its capabilities.
