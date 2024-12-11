@@ -16,7 +16,7 @@ This project aims to develop a Traffic Light Detection System using two Raspberr
 * LED Indicator System: Light up LEDs on the client Pi corresponding to the classified traffic light color.
 
 ## Target Build System
-* Server Pi: Runs on a custom Buildroot Linux image.
+* Server Pi: Runs on a custom Linux image built using Buildroot.
 * Client Pi: Operates on a standard Linux image.
 
 ## Hardware Platform
@@ -27,7 +27,7 @@ This project uses the Raspberry Pi 4B as the primary hardware platform for both 
 * LEDs: Red, yellow, and green LEDs to display the detected traffic light color.
 
 ## Open Source Projects Used
-* [OpenCV](https://github.com/opencv/opencv) - For image processing and traffic light color classification.
+* [OpenCV](https://github.com/opencv/opencv) - For image processing i.e traffic light detection and color classification.
 * [Buildroot](https://github.com/buildroot/buildroot) - For creating a custom Linux image for the server Pi.
 
 ## Previously Discussed Content
@@ -36,6 +36,8 @@ This project uses the Raspberry Pi 4B as the primary hardware platform for both 
 
 ## New Content
 * Buildroot: Building a custom Linux image using Buildroot for the server Pi
+* Socket Communication: Using the UDP protocol for frame transfer, more suitable for real-time streaming applications.
+* Server-Side Compression: Perform image compression on the server before transferring frames to reduce latency.
 * OpenCV: Implementing traffic light detection and color classification.
 * Integrating LEDs: Use LEDs to display the classified traffic light color.
 
