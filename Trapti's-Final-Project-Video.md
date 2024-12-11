@@ -27,7 +27,7 @@ This Video Demonstrates:
 
 * A quick overview of the project.
 * The setup process for implementing the system.
-* A live demo showing how the system works.
+* A demo showing how the system works.
 
 # Challenges
 
