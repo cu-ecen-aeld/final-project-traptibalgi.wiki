@@ -37,6 +37,6 @@ OpenCV was effective, but the traffic light detection occasionally produced fals
 
 # Lessons Learned:
 
-1. Building custom Linux images tailored to specific hardware.
+1. Building custom images tailored to specific hardware.
 2. Capturing video using V4L2 and understanding its workflow.
 3. Utilizing OpenCV for image processing and exploring its capabilities.
