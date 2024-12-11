@@ -5,6 +5,9 @@ This project focuses on developing a Traffic Light Detection System using the fo
 * A USB camera
 * OpenCV for image processing
 
+![Block Diagram](https://github.com/user-attachments/assets/6327a555-b739-48c1-a7e9-ffc116f2d2a7)
+
+
 ## System Architecture:
 
 ### Server Raspberry Pi:
