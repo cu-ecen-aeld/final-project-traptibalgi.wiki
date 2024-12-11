@@ -1,4 +1,4 @@
-# Overview
+# Overview - Traffic Light Detection System
 This project focuses on developing a Traffic Light Detection System using the following key components:
 
 * Two Raspberry Pi 4B devices
