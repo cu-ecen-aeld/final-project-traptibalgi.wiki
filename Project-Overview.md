@@ -7,7 +7,7 @@ This project aims to develop a Traffic Light Detection System using two Raspberr
 1. The client Pi processes the received video frames using OpenCV to detect traffic lights and classify their colors (red, yellow, or green). Based on the classification, an LED corresponding to the detected color will light up. The client Pi will use OpenCV for detecting traffic lights and color classification. 
 
 ### Block Diagram
-![Block Diagram](https://github.com/user-attachments/assets/399fc6e8-f768-4c3e-8f78-ec91ba662dcd)
+![Block Diagram](https://github.com/user-attachments/assets/c832575a-ebd8-4f27-a145-6ce7b32f27ac)
 
 ## Project Goals
 * Communication Between Pis: Establish a socket communication for transferring video frames from the server Pi to the client Pi.
